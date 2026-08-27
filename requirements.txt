@@ -1,0 +1,12 @@
+Django>=4.2,<5.1
+djangorestframework>=3.14.0
+django-filter>=23.5
+django-redis>=5.4.0
+redis>=5.0.0
+celery>=5.3.6
+psycopg2-binary>=2.9.9
+Faker>=24.0.0
+gunicorn>=21.2.0
+python-dotenv>=1.0.1
+pytest>=8.0.0
+pytest-django>=4.8.0
